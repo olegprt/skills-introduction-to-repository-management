@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @olegprt
+/src/backend/database.py      @olegprt
+/src/backend/routers/auth.py  @olegprt
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @olegprt
